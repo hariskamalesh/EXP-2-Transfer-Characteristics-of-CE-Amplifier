@@ -25,7 +25,7 @@ circuit diagram:
 <img width="837" height="736" alt="image" src="https://github.com/user-attachments/assets/f3497a19-1a77-4fef-bb9b-ecc6470d55ed" />
 
 simulation result:
-<img width="736" height="775" alt="image" src="https://github.com/user-attachments/assets/197c9368-737f-47dc-a8de-b6ebd7e713ff" />
+<img width="1200" height="896" alt="Gemini_Generated_Image_yc6elyc6elyc6ely" src="https://github.com/user-attachments/assets/9ed01b5a-ca91-4e13-ac88-e9bd95581e86" />
 
 
 Result:
